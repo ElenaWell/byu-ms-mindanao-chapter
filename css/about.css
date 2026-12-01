@@ -57,6 +57,18 @@
     color: var(--color-gold);
     font-size: 1rem;
 }
+.section-eyebrow {
+    color: var(--color-gold);
+    font-weight: 700;
+}
+
+#about-hero-title {
+    color: var(--color-white);
+}
+
+#about-hero-title span {
+    color: var(--color-gold);
+}
 
 .about-hero h1 {
     max-width: 780px;

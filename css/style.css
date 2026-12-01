@@ -1098,6 +1098,14 @@ button:focus-visible {
     font-size: clamp(3rem, 5vw, 4.5rem);
 }
 
+.career-copy h2 .career-heading-highlight {
+    color: var(--color-light-navy);
+}
+
+.career-copy h2 .career-heading-teal {
+    color: var(--color-light-accent-blue);
+}
+
 .career-copy p {
     margin-bottom: 24px;
     color: var(--color-text);
