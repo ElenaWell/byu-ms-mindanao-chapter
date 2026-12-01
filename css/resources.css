@@ -148,15 +148,20 @@
     line-height: 1.8;
 }
 
+
+/* CAREER RESOURCES HERO BUTTON */
 .resources-hero .button-primary {
-    background: var(--color-gold);
+    background: var(--color-white);
+    border-color: var(--color-white);
     color: var(--color-deep-navy);
 }
 
 .resources-hero .button-primary:hover {
-    border-color: var(--color-white);
-    background: var(--color-white);
+    background: var(--color-gold);
+    border-color: var(--color-gold);
+    color: var(--color-deep-navy);
 }
+
 
 /* [SIZE] Hero note — Scholarships hero note: 1.5rem */
 .resources-hero-note {
@@ -250,6 +255,21 @@
 
 .forage-feature-content {
     padding: clamp(32px, 5vw, 64px);
+}
+
+
+/* FORAGE SIMULATIONS BUTTON */
+/* FORAGE SIMULATIONS BUTTON */
+.forage-feature-content .button-primary {
+    background: var(--color-navy);
+    border-color: var(--color-navy);
+    color: var(--color-white);
+}
+
+.forage-feature-content .button-primary:hover {
+    background: var(--color-gold);
+    border-color: var(--color-gold);
+    color: var(--color-deep-navy);
 }
 
 /* [SIZE] Resource label — Scholarships card category: 0.8rem */
@@ -881,3 +901,4 @@
         line-height: 1.7;
     }
 }
+

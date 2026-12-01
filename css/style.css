@@ -2366,3 +2366,37 @@ button:focus-visible {
         display: none;
     }
 }
+
+
+/* =========================================
+   HOME CTA — CENTERED DESKTOP LAYOUT
+   ========================================= */
+
+@media (min-width: 901px) {
+    .join-layout {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        text-align: center;
+    }
+
+    .join-copy {
+        width: 100%;
+        max-width: 760px;
+    }
+
+    .join-copy p {
+        margin-inline: auto;
+    }
+
+    .join-cta {
+        justify-content: center;
+    }
+
+    .join-layout > .join-button {
+    align-self: center;
+    margin-left: 0;
+    }
+}
