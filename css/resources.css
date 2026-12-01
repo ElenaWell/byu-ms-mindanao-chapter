@@ -681,3 +681,203 @@
         transform: none;
     }
 }
+
+
+
+/* =========================================
+   DESKTOP SIZING & ALIGNMENT REFINEMENTS
+   ========================================= */
+
+@media (min-width: 901px) {
+
+    /* Consistent content frame */
+    .resources-hero-content,
+    .resources-intro-layout,
+    .featured-resources > .container,
+    .career-guidance > .container,
+    .resources-reminder-layout {
+        max-width: 1160px;
+        margin-inline: auto;
+    }
+
+    /* Hero */
+    .resources-hero-content {
+        min-height: clamp(500px, 55vw, 650px);
+        padding-block: clamp(48px, 6vw, 72px);
+    }
+
+    .resources-hero h1 {
+        max-width: 760px;
+        font-size: clamp(3.2rem, 6vw, 5.5rem);
+    }
+
+    .resources-hero-description {
+        max-width: 600px;
+        font-size: clamp(1rem, 1.4vw, 1.2rem);
+        line-height: 1.7;
+    }
+
+    .resources-hero-note {
+        max-width: 580px;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    /* Section spacing */
+    .resources-intro,
+    .featured-resources,
+    .career-guidance,
+    .resources-reminder {
+        padding-block: clamp(64px, 7vw, 92px);
+    }
+
+    /* Introduction */
+    .resources-intro-layout {
+        gap: clamp(40px, 4vw, 56px);
+    }
+
+    .resources-intro .eyebrow,
+    .resources-section-heading .eyebrow {
+        font-size: 0.9rem;
+    }
+
+    .resources-intro h2,
+    .resources-section-heading .section-heading,
+    .resources-reminder h2 {
+        font-size: clamp(2.5rem, 4vw, 3.5rem);
+        line-height: 1.15;
+    }
+
+    .resources-intro-layout > p,
+    .resources-section-heading .section-heading-description,
+    .resources-reminder-layout > div > p:last-child {
+        font-size: clamp(1rem, 1.25vw, 1.15rem);
+        line-height: 1.7;
+    }
+
+    .resources-section-heading {
+        max-width: 760px;
+        margin-bottom: 36px;
+    }
+
+    /* Featured resource */
+    .forage-feature-content {
+        padding: clamp(28px, 3vw, 40px);
+    }
+
+    .forage-feature h3,
+    .forage-aside-heading,
+    .guidance-card h3 {
+        font-size: clamp(1.35rem, 1.8vw, 1.65rem);
+    }
+
+    .forage-feature-content > p,
+    .forage-benefits li,
+    .guidance-card p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .forage-aside-description {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .forage-feature-content .button {
+        font-size: 1rem;
+    }
+
+    /* Guidance cards */
+    .guidance-grid {
+        gap: clamp(18px, 2vw, 24px);
+    }
+
+    .guidance-card {
+        padding: clamp(24px, 2.5vw, 32px);
+    }
+
+    .guidance-number {
+        font-size: 1.1rem;
+    }
+
+    /* Center closing CTA */
+    .resources-reminder-layout {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        text-align: center;
+    }
+
+    .resources-reminder-layout > div {
+        max-width: 720px;
+    }
+
+    .resources-reminder .eyebrow {
+        font-size: 0.9rem;
+    }
+
+    .resources-reminder .button {
+        align-self: center;
+        font-size: 1rem;
+    }
+}
+
+/* =========================================
+   MOBILE TYPOGRAPHY REFINEMENTS
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    /* Hero */
+    .resources-hero-description {
+        font-size: 1rem;
+        line-height: 1.65;
+    }
+
+    .resources-hero-note {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    /* Introduction */
+    .resources-intro-layout > p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    /* Section descriptions */
+    .resources-section-heading .section-heading-description {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    /* Featured resource */
+    .forage-feature-content > p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .forage-benefits li {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .forage-aside-description {
+        font-size: 0.95rem;
+        line-height: 1.65;
+    }
+
+    /* Career guidance cards */
+    .guidance-card p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    /* Closing CTA */
+    .resources-reminder-layout > div > p:last-child {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+}
