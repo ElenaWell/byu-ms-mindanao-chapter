@@ -497,7 +497,7 @@
 
 /* ROW 5 — TWO ADDITIONAL OFFICERS */
 .officer-card:nth-child(11) {
-    grid-column: 4 / span 3;
+    grid-column: 5 / span 3;
 }
 
 .officer-card:nth-child(12) {
