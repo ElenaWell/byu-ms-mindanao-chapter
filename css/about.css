@@ -1191,7 +1191,7 @@
     .officer-card img {
     display: block;
     width: 100%;
-    height: 230px; /* I increased the height of the officer images for mobile viewport" */
+    height: 235px; /* I increased the height of the officer images for mobile viewport" */
     margin-bottom: 18px;
     object-fit: cover;
     object-position: center;
